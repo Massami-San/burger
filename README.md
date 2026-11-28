@@ -1,5 +1,7 @@
 # 🍔 Burger — Sabor em cada mordida
 
+🔗 **Acesse o site:** https://massami-san.github.io/burger/
+
 Cardápio digital de uma hamburgueria artesanal, no estilo dos apps de delivery. Feito só com **HTML, CSS e JavaScript puro**, sem frameworks e sem build.
 
 O projeto também serve de estudo dos métodos de array do JavaScript: `forEach`, `map`, `filter` e `reduce`. Cada uso está marcado no código com um comentário.
@@ -87,6 +89,7 @@ Para encontrar os métodos de array no código, procure pelas marcações `[FORE
 
 - O botão "Finalizar pedido" é apenas demonstrativo: ele mostra uma mensagem de confirmação e esvazia a sacola, sem enviar o pedido a lugar nenhum.
 - A sacola não é salva: ela se perde ao recarregar a página.
+- A API do projeto (cadastro, login e produtos, com Node.js e PostgreSQL) fica em outro repositório: [burger-api](https://github.com/Massami-San/burger-api).
 
 ---
 
